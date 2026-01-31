@@ -1,0 +1,2 @@
+# Requires: virtual-liminal
+# (Not available on PyPI)
